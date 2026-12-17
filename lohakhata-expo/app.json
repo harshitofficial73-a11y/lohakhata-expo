@@ -21,6 +21,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "owner": "harsh0797s-team",
+    "extra": {
+      "eas": {
+        "projectId": "a8378689-e0e5-44f1-926d-5c8fd9261562"
+      }
     }
   }
 }
